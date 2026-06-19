@@ -1,0 +1,4 @@
+Method A,Method B,N,Wilcoxon statistic,p-value,Result
+Random Search,Hill Climbing,2500,385273.0,1.4521362945999704e-233,Significant
+Random Search,Adaptive ES,2500,582222.0,1.2679033698331019e-162,Significant
+Hill Climbing,Adaptive ES,2500,1039928.0,1.304691373023606e-47,Significant
